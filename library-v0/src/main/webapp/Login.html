@@ -1,0 +1,39 @@
+<html>
+    <script>
+      function validateFields(){
+        var userEmail = document.getElementById("userEmail").value;
+        var userPassword = document.getElementById("userPassword").value;
+        if(userEmail === "" || userEmail.length() === 0){
+          alert("Please enter the email");
+          return false;
+        }
+        else if(userPassword === "" || userPassword.length() === 0){
+           alert("Please enter the password");
+           return false;
+        }
+        else{
+             return true;
+        }
+      }
+
+    </script>
+    <div>
+        <a href="">Home</a> |
+        <a href="">Register</a> |
+    </div>
+    <hr>
+    <!-- content-->
+    <div>
+        <h2>Welcome to Library Mgmt System</h2>
+        <form action="./login" method="post">
+            Email: <input type="email" name="email" id="userEmail"/>
+            Password: <input type="password" name="userPassword" id="userPassword"/>
+            <input type="submit" value="Login" onclick="validateFields()"/>            
+        </form>
+    </div>
+    <hr>
+    <!--Footer-->
+    <div>
+        Copyrights @CDAC AC 2026
+    </div>
+</html>
