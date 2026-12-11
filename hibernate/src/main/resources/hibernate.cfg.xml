@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+    "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+    "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+  <session-factory>
+    <!-- Run in MySQL first:  CREATE DATABASE elibrary;  -->
+    <property name="jakarta.persistence.jdbc.driver">com.mysql.cj.jdbc.Driver</property>
+    <property name="jakarta.persistence.jdbc.url">jdbc:mysql://localhost:3306/elibrary</property>
+    <property name="jakarta.persistence.jdbc.user">root</property>
+    <property name="jakarta.persistence.jdbc.password">root</property>
+
+    <!-- create = drop and rebuild tables on every run (demo only) -->
+    <property name="hibernate.hbm2ddl.auto">create</property>
+    <property name="hibernate.show_sql">true</property>
+    
+    <mapping class="com.demo.Student"/>
+    <mapping class="com.demo.Department"/>
+    <mapping class="com.demo.StudentCard"/>
+    <mapping class="com.demo.Course"/>
+  </session-factory>
+</hibernate-configuration>
